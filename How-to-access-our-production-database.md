@@ -7,7 +7,8 @@ Here are the steps to ssh into our RDS instance.
 
 2. Install the postgresql client on the beanstalk instance - `sudo yum install -y postgresql`
 
-3. Get the `PG_CONNSTR` connection string (you can see this in beanstalk - I'm not going to post it here for security reasons) and simply run `psql "$PG_CONNSTR"` to access the database.
+3. Get the `PG_CONNSTR` connection string and simply run `psql "$PG_CONNSTR"` to access the database. To get this string, simply run ` /opt/elasticbeanstalk/bin/get-config environment` in the Beanstalk instance and you'll see it.
+
 
 
 
