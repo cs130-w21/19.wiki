@@ -2,7 +2,7 @@
 
 ## Buy and sell routes
 
-![](http://www.plantuml.com/plantuml/png/PLBBRjim4BppA-Pas8WjtNKe4iifKBHeZ2g7tWgQNBb4MP9OaZ62el_UPQpqWLu4ShWpExkZsrmqb_hTAsrAP1ZlA1JeZ54bUN769Ir09duYRlYah2xwf3FXy7fe-66lrBXxCztS3EXrSdrXRLquzpzEzNcRoVkVY3DoYUOR9kY2nCuGZceIre0p5PZANwweL4vODO2RdnIvpD6xY9FsEXXIPuurmSrOvphFOhELpJNOZFxQ96-mMc7zH_Dk7E-FZtVx3_TONphk2ewRZOAqF-oRwvTLuF7pnmKRK9FCIcqf_vZu_Uv29g44kg1DI-AOWhrA7FOxcMkt6_3mNWXo6GSmbSfXqRL_AvBFX5Y-4bzSfeNGsBDsdgn2Y4KAMWZJLiB1My4h4vXqZc70k_3V8Y8lcu32mwTcSzbv3TeOIfAUfqw1kdFNOPPoYKeYGu-Mbvos44SBoGNJUf4LNGLBhpUcdCWKzqJ-kOa5--9LoK7ToaT-hby0)
+![](http://www.plantuml.com/plantuml/png/NP0nRy8m48Lt_uetHI0LiZDKa8IfLOiKXcwLIIxKmjZMsIv2LVzx7GAXxH9PxzxxSlUMFaWEyQY5R89bD5gH2P0UfN1feXhbP18yyITnhzUYbK7kf2TKjqUlLuKGvUonNY2NJkM1PQlCFl_QnVE39ws_OJluO9i3QiW0nweXRCIURNHG7OwI3nJGHEQqWZx3EZ82ehv0zyFeVOWbL8tiveMp73ghbSLEQcaQkbCdFdPTkgAtTT6q7lcmXPyYop2vCrTbkTviLyNp6fFJdES1c-bK8Fs-AXQuz8JjsykeH9UAe5jZumhZN1bFAMBeXBuCGWOoxO2eYjdbgjUdP4_FSW6c4DbSgUrl7cbFiE63-AGyZO5EAasjI4pnp_77WDdOhBR-6bYcJppg7m00)
 ```
 @startuml
 actor client as C
@@ -10,6 +10,8 @@ participant server as S
 database Database  as DB
 
 C->S: /api/trading/{buy,sell} of stock S at price P
+group if market currently open
+ 
 S->S: get cur_price of S & current portfolio balance
 group if (sufficient funds / stocks) && (cur_price ACCEPTABLE (w.r.t P))
  S->DB: start TXN
@@ -19,6 +21,9 @@ group if (sufficient funds / stocks) && (cur_price ACCEPTABLE (w.r.t P))
  S-->C: return updated portfolio
  else otherwise
  S-->C: failed
+end
+else otherwise
+S-->C: failed - market closed
 end
 @enduml
 ```
