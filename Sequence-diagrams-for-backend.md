@@ -30,7 +30,7 @@ end
 
 
 ## User Authentication
-![](http://www.plantuml.com/plantuml/png/fP31Ri8m38RlUGg_mDOxXmb1fKtQ92Qw-sGQqqPBuyfsORpzqghq0DnsQHFR__V_yLeDnOOkEgoD1UeOA1cWmjRrkHFgq6CkACc9PAnNpgFX0PMWl1vokTmurmWFFOGZ37aS4Xj4RXho49BRFhrKA_ZSLLzGu61j8TG4DHBONmz7pY8wJ-eRMCAEe03gC4JmJ3hHCGgXlm3zPe2h9eStr1PwL3sp-AmDgO53BPVUdjlS6gVApGegOw5xT07Z4FdlXH2IyVYuSZFXT--ppmSt8G72G99LhsImPVu9fDCpb5G39-SeAW5RIt8EIhFscAt8EqhUkVl5n8cyy9NauIwMX3LtXv3GiXy4pLSHgkqsflulvqt_OMeUBFkDlzbmnior9SIUEZxHmnoZrJf_XYx-0G00)
+![](http://www.plantuml.com/plantuml/png/hL3BhjD03DtFL_W78Fikq5KJ11985n7so4ryan6JSMHxMlhtUAAseBPBDicCvppEyOiQYfKb1HoC1OOKAHkWGXjMVub3ND47Id8agVC-Z6XuG2NehWSVT_iG9k6oGdo3ud38R91uccY4c4FxxaE_Ws-l_GzeiDZS24rHpN7VhuStTXATDlQTMCQ5e05QC2OOcNHJnoI4undejmk4VdFuZ3h3Ygedbj6vCKzm6EIysllPdoggs--WDnPwb6wWWcZyULE8sRYMw_QR_EkNYyzNdc86X4BYh4zaq3B_YgHR3INLo3a4IhuUjfda59KgjzrvOokIuQE8GnU7uaI1yXZ2uvfIzRcvrS3FDlEtyS3B8MOqTuUeVXMXmUv3w_zCVOT-se6BkNlzNUnlYVwPGUCc2n_fQQfgzUAVigG_)
 ```
 @startuml
 actor client as C
@@ -47,7 +47,7 @@ DB->S: OK
 S->S: Login a uer / Get Cookies for session
 
 else otherwise
-S->S: failed
+S->C: Return Error message
 end
 
 
@@ -56,7 +56,7 @@ group if username / password combination is correct
 S->S: Login a user / Get Cookies for session
 
 else otherwise
-S->S: failed
+S->C: Return Error message
 end
 else otherwise
 
