@@ -13,5 +13,5 @@ We do CICD on Travis CI. For every push onto every branch (except the protected 
 
 Once merged to `master`, tested & built successfully, Travis CI will kick off the deployment to elastic beanstalk. We must not skip builds and deployments on `master`.
 
-The **master** branch is a direct reflection of what's deployed in production. We do not operate on a tag & release system to streamline and simplify the project.
+The **master** branch is a direct reflection of what's deployed in production. To streamline and simplify the project, we do not operate on a tag & release system.
 
