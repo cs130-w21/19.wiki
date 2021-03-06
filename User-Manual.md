@@ -1,4 +1,4 @@
-### Installation Instructions
+## Installation Instructions
 
 To install the application on your local machine, please complete the following steps: 
 
@@ -26,5 +26,17 @@ To install the application on your local machine, please complete the following 
 7. Start both the client and server in development mode. See the root directory package.json for more details. `npm start`
 
 8. Navigate to localhost:3000 by to see the frontend! Backend is hosted in the default port 8080.
+
+
+## User Guide
+
+1. Our application's landing page is the Market page, where most of the action happens 💁. This is what it should look like:
+
+
+
+
+
+
+
 
 
