@@ -7,7 +7,7 @@ To install the application on your local machine, please complete the following 
 
 2. Install and run PostgreSQL using the instructions [here](https://postgresapp.com).
 
-3. We get our stock data from [finnhub.io ](https://finnhub.io), so follow that link and make a free account. Get your API KEY, and save it for step 6.
+3. We get our stock data from [finnhub.io ](https://finnhub.io), so follow that link and make a free account. Get your API KEY, and save it for step 7.
 
 3. When steps 1 and 2 are completed, head over to the main page of this repository and clone it.
 
