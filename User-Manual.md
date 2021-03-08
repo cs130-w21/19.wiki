@@ -62,7 +62,7 @@ The user should fill out the necessary fields, and be able to register an accoun
 
 ![](https://github.com/cs130-w21/19/blob/add-images/Images/Screen%20Shot%202021-03-07%20at%205.29.15%20PM.png)
 
-To execute the order, the user must 1) press either the Buy or Sell button, 2) enter the amount they wish to buy or sell in the provided input field, and then finally 3) click on the 'buy/sell unit...' button. As long as the user had enough "money" in their account and the trade occurred during open market hours, the order should be filled successfully. After the stock is traded, the user can go down to the Portfolio tab on the same page, and see their newest addition or updated item in the portfolio.
+ To execute the order, the user must 1) press either the Buy or Sell button, 2) enter the amount they wish   to buy or sell in the provided input field, and then finally 3) click on the 'buy/sell unit...' button. As long as the user had enough "money" in their account and the trade occurred during open market hours, the order should be filled successfully. After the stock is traded, the user can go down to the Portfolio tab on the same page, and see their newest addition or updated item in the portfolio.
 
 8. For more insights on their portfolio and trading history, the user can move to the Profile page from the navigation bar. The user's profile page will have the user's entire portfolio and trading history on their account, along with some graphs showcasing their portfolio distribution and portfolio growth over time.
 
