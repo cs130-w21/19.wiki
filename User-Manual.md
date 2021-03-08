@@ -32,6 +32,44 @@ To install the application on your local machine, please complete the following 
 
 1. Our application's landing page is the Market page, where most of the action happens 💁. This is what it should look like:
 
+![Landing Page](https://github.com/cs130-w21/19/blob/add-images/Images/Screen%20Shot%202021-03-07%20at%205.16.13%20PM.png)
+
+As evident from the picture above, a new user does not have permission to create a watchlist and/or view their portfolio. They also cannot begin trading stocks without creating an account. At the very minimum, the user can still search up stocks and view the corresponding charts. 
+
+2. A new user should navigate to the Sign Up Page via the navigation bar. The result should look like this:
+
+![](https://github.com/cs130-w21/19/blob/add-images/Images/Screen%20Shot%202021-03-07%20at%205.16.33%20PM.png)
+
+
+The user should fill out the necessary fields, and be able to register an account successfully.
+
+3. Once the registration is completed, the user will be redirected back to the Market Page, but this time with all permissions enabled. 
+
+![](https://github.com/cs130-w21/19/blob/add-images/Images/Screen%20Shot%202021-03-07%20at%205.17.05%20PM.png)
+
+
+4. To help users with onboarding, we decided to include an inbuilt tutorial as part of our application, which, when launched, will give users a guided tour of the application’s main features. The picture above shows the starting point of the tutorial (captured by the beacon). The tutorial gets launched automatically for new users, and for registered users it can be relaunched by clicking on the ‘?’ button in the navigation bar.
+
+![](https://github.com/cs130-w21/19/blob/add-images/Images/Screen%20Shot%202021-03-07%20at%205.17.13%20PM.png)
+
+5. In the search bar at the top of the page, the user can search for stocks by ticker or company name, and find the corresponding graphical data in the chart section below.
+
+6. Once the user has chosen a stock, they can move to the chart section, and analyze data for the given stock. If they like, they may watchlist the stock by clicking on the star icon, and the watchlisted stock should then appear in their watchlist at the bottom of the page.
+
+![](https://github.com/cs130-w21/19/blob/add-images/Images/Screen%20Shot%202021-03-07%20at%205.17.31%20PM.png)
+
+7. By now the user should know how to search for a stock, and add it to their watchlist. The next step is to learn how to trade. All users start out with $75,000 in paper money that they can use to buy or sell stocks. To trade a stock, the user must use the 'Buy and Sell' widget shown below. 
+
+![](https://github.com/cs130-w21/19/blob/add-images/Images/Screen%20Shot%202021-03-07%20at%205.29.15%20PM.png)
+
+To execute the order, the user must 1) press either the Buy or Sell button, 2) enter the amount they wish to buy or sell in the provided input field, and then finally 3) click on the 'buy/sell unit...' button. As long as the user had enough "money" in their account, the order should be filled successfully. After the stock is traded, the user can go down to the Portfolio tab on the same page, and see their newest addition or updated item in the portfolio.
+
+
+
+
+
+
+
 
 
 
