@@ -70,7 +70,7 @@ The user should fill out the necessary fields, and be able to register an accoun
 ![](https://github.com/cs130-w21/19/blob/add-images/Images/watchlist.PNG)
 
 10. In the Profile Page, the portfolio will be shown with trading history. Also with the Portfolio Growth chart, users can see the trading performance and they can use this chart to improve their future strategies. Moreover, there is also a line chart for users to see the total values they earn from the stocks from each period. 
-![](https://github.com/cs130-w21/19/blob/add-images/Images/Portfoliotab.PNG)
+![](https://github.com/cs130-w21/19/blob/add-images/Images/piechart.PNG)
 ![](https://github.com/cs130-w21/19/blob/add-images/Images/pgrowthlinechart.PNG)
 
 11. In “Your Trading History” tab on Stonks, it shows the user all the purchase they made. To make it convenient, the user can sort each column as he desires. 
